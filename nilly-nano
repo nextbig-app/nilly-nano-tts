@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+case "$(uname -sm)" in
+    "Darwin arm64") platform=macos-arm64 ;;
+    "Linux aarch64"|"Linux arm64") platform=linux-arm64 ;;
+    "Linux x86_64"|"Linux amd64") platform=linux-amd64 ;;
+    "Linux i686") platform=linux-i686 ;;
+    *) echo "Supported platforms: macOS ARM64 and Linux ARM64, AMD64, or i686." >&2; exit 1 ;;
+esac
+dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec "$dir/runtime/nilly-nano-$platform" "$@"

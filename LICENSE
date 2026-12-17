@@ -1,0 +1,66 @@
+Nilly Nano Community License 1.0
+
+Copyright (c) 2026 NextBigApp. All rights reserved except as granted below.
+
+1. Scope
+
+This license covers NextBigApp's rights in the Nilly Nano model weights,
+compiled runtimes, native libraries, and launcher distributed with this
+license (the "Software"). It does not cover other Nilly models. The example
+code and third-party components have separate terms under section 6.
+
+2. Free use
+
+Subject to these terms, NextBigApp grants you a worldwide, nonexclusive,
+royalty-free license to download, install, copy, and run the Software for
+personal, academic, research, and commercial purposes. You may host it on
+your own servers, use internal APIs, and integrate it into free or paid
+products and services.
+
+3. Embedded distribution
+
+You may distribute the Software as an integrated part of your application
+or device, including through app stores. This includes linking the supplied
+native libraries into your application and delivering model files as app
+resources. Include this license with the product and retain copyright
+notices. Recipients may use the embedded Software under this license. Your
+own product may have its own name and license.
+
+4. Attribution
+
+Credit "Nilly Nano by NextBigApp" in an accessible place in any product,
+service, publication, or publicly shared work using the Software or its
+output. An About screen, credits, documentation, or accompanying description
+is sufficient. Private use requires no public credit. Spoken attribution in
+individual audio files is not required. Do not imply endorsement.
+
+5. Restrictions and output
+
+You may not redistribute or sell the Software as a standalone product,
+repackage it as a standalone download, or offer it under a different model
+name or as your own model. Selling access to a standalone text-to-speech
+API powered by the Software requires a separate written license from
+NextBigApp. This includes charging by request or subscription. Integrating
+speech into a paid application or service is permitted under sections 2–4.
+
+You may use, edit, distribute, and sell generated audio, subject to section
+4. NextBigApp claims no ownership of your output under this license. You
+are responsible for any rights needed for your inputs and use of outputs.
+
+6. Separate licenses
+
+Example source code in examples/ and the supplied NillyDemo Xcode example
+project, including its Swift source and C header, are licensed under the MIT
+License in examples/LICENSE or LICENSE-EXAMPLES.txt. This does not extend
+the MIT License to the Software. Third-party materials remain subject to
+their own licenses. Nothing here limits rights granted by those licenses or
+rights that cannot be restricted by law.
+
+7. Disclaimer
+
+To the extent permitted by applicable law, the Software is provided as is,
+without warranties of any kind, including merchantability, fitness for a
+particular purpose, or noninfringement. To the extent permitted by law,
+NextBigApp is not liable for damages arising from use of the Software.
+
+For separate licensing, contact NextBigApp at https://nextbig.app/contact.
