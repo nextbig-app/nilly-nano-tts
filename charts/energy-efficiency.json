@@ -1,205 +1,543 @@
 {
   "date": "2026-12-17",
   "release": "v1.0.0",
-  "device": "MacBook Pro (M4 Max, Mac16,6)",
-  "os": "macOS 27.2.1",
-  "monitor": "macmon 0.12.1",
-  "metric": "Incremental CPU energy in joules per minute of generated audio",
-  "sampling_interval_ms": 500,
-  "runtime_sha256": "87f7346b42f2c6fd31ab3f477a71e17b1c4de0960185ba44c2061f3b8d6faed3",
-  "model_sha256": "2b2a2c5a36e2418e50c5588d1426d588e434d7b015972315f2a11459c4c9b818",
-  "summary": {
-    "general": {
-      "median_j_per_audio_min": 1.402917,
-      "min_j_per_audio_min": 0.932346,
-      "max_j_per_audio_min": 1.681136
-    },
-    "numerals": {
-      "median_j_per_audio_min": 1.566369,
-      "min_j_per_audio_min": 1.253637,
-      "max_j_per_audio_min": 1.73964
-    }
-  },
-  "phases": [
-    {
-      "phase": "idle",
-      "elapsed_s": 10.003356,
-      "audio_s": 0.0,
-      "requests": 0,
-      "samples": 19,
-      "sampled_s": 9.498642,
-      "mean_cpu_w": 8.173037
-    },
-    {
-      "phase": "general",
-      "elapsed_s": 12.002131,
-      "audio_s": 3049.744,
-      "requests": 1143,
-      "samples": 23,
-      "sampled_s": 11.490502,
-      "mean_cpu_w": 13.306184,
-      "baseline_cpu_w": 7.789629,
-      "added_cpu_j_per_audio_min": 1.302609
-    },
-    {
-      "phase": "idle",
-      "elapsed_s": 10.003513,
-      "audio_s": 0.0,
-      "requests": 0,
-      "samples": 19,
-      "sampled_s": 9.492449,
-      "mean_cpu_w": 7.40622
-    },
-    {
-      "phase": "numerals",
-      "elapsed_s": 12.005182,
-      "audio_s": 3016.234667,
-      "requests": 1332,
-      "samples": 23,
-      "sampled_s": 11.498116,
-      "mean_cpu_w": 12.252404,
-      "baseline_cpu_w": 7.002916,
-      "added_cpu_j_per_audio_min": 1.253637
-    },
-    {
-      "phase": "idle",
-      "elapsed_s": 10.002179,
-      "audio_s": 0.0,
-      "requests": 0,
-      "samples": 19,
-      "sampled_s": 9.517119,
-      "mean_cpu_w": 6.599611
-    },
-    {
-      "phase": "numerals",
-      "elapsed_s": 12.00311,
-      "audio_s": 3003.52,
-      "requests": 1326,
-      "samples": 23,
-      "sampled_s": 11.497775,
-      "mean_cpu_w": 13.841785,
-      "baseline_cpu_w": 6.696017,
-      "added_cpu_j_per_audio_min": 1.713418
-    },
-    {
-      "phase": "idle",
-      "elapsed_s": 10.003863,
-      "audio_s": 0.0,
-      "requests": 0,
-      "samples": 19,
-      "sampled_s": 9.496137,
-      "mean_cpu_w": 6.792423
-    },
-    {
-      "phase": "general",
-      "elapsed_s": 12.008161,
-      "audio_s": 3034.330667,
-      "requests": 1136,
-      "samples": 23,
-      "sampled_s": 11.503662,
-      "mean_cpu_w": 14.492269,
-      "baseline_cpu_w": 8.161461,
-      "added_cpu_j_per_audio_min": 1.503225
-    },
-    {
-      "phase": "idle",
-      "elapsed_s": 10.004643,
-      "audio_s": 0.0,
-      "requests": 0,
-      "samples": 19,
-      "sampled_s": 9.481623,
-      "mean_cpu_w": 9.530499
-    },
-    {
-      "phase": "general",
-      "elapsed_s": 12.010239,
-      "audio_s": 3071.734667,
-      "requests": 1151,
-      "samples": 23,
-      "sampled_s": 11.496811,
-      "mean_cpu_w": 13.674096,
-      "baseline_cpu_w": 9.69982,
-      "added_cpu_j_per_audio_min": 0.932346
-    },
-    {
-      "phase": "idle",
-      "elapsed_s": 10.003937,
-      "audio_s": 0.0,
-      "requests": 0,
-      "samples": 19,
-      "sampled_s": 9.514092,
-      "mean_cpu_w": 9.86914
-    },
-    {
-      "phase": "numerals",
-      "elapsed_s": 12.002333,
-      "audio_s": 3013.248,
-      "requests": 1330,
-      "samples": 23,
-      "sampled_s": 11.502865,
-      "mean_cpu_w": 15.360874,
-      "baseline_cpu_w": 8.081781,
-      "added_cpu_j_per_audio_min": 1.73964
-    },
-    {
-      "phase": "idle",
-      "elapsed_s": 10.003214,
-      "audio_s": 0.0,
-      "requests": 0,
-      "samples": 19,
-      "sampled_s": 9.47998,
-      "mean_cpu_w": 6.294421
-    },
-    {
-      "phase": "numerals",
-      "elapsed_s": 12.002675,
-      "audio_s": 3050.218667,
-      "requests": 1347,
-      "samples": 23,
-      "sampled_s": 11.50221,
-      "mean_cpu_w": 13.018733,
-      "baseline_cpu_w": 7.007243,
-      "added_cpu_j_per_audio_min": 1.41932
-    },
-    {
-      "phase": "idle",
-      "elapsed_s": 10.003391,
-      "audio_s": 0.0,
-      "requests": 0,
-      "samples": 19,
-      "sampled_s": 9.495635,
-      "mean_cpu_w": 7.720065
-    },
-    {
-      "phase": "general",
-      "elapsed_s": 12.001041,
-      "audio_s": 3066.668,
-      "requests": 1149,
-      "samples": 23,
-      "sampled_s": 11.488822,
-      "mean_cpu_w": 15.080762,
-      "baseline_cpu_w": 7.920986,
-      "added_cpu_j_per_audio_min": 1.681136
-    },
-    {
-      "phase": "idle",
-      "elapsed_s": 10.003413,
-      "audio_s": 0.0,
-      "requests": 0,
-      "samples": 19,
-      "sampled_s": 9.512511,
-      "mean_cpu_w": 8.121907
-    }
+  "metric": "CPU energy attributed to the synthesis process above idle, in joules per minute of generated audio",
+  "counter": "proc_pid_rusage (RUSAGE_INFO_V6, ri_energy_nj)",
+  "method": "Each model and device pair processed 136 sequential requests from raw text to PCM. Model loading, six warm-up requests per trial and playback were excluded. Each counter read followed a 1 ms yield. We subtracted the mean power of the adjacent 125 ms idle periods multiplied by the synthesis time. Each general run combines two 12-prompt batches. Each number-heavy run contains five prompts. The chart shows medians and the full range across runs.",
+  "scope": "Compare the tested configurations on the same device. Voices, runtimes and output rates differ. These results do not measure whole-device battery use or voice quality. Only Nano was tested on Apple Watch.",
+  "runtimes": [
+    "Nilly Nano used Rust. The iPhone and watch results for Nano came from an earlier run with the same prompts and counter.",
+    "Nilly Mini INT8 used ONNX Runtime 1.23.2 on the Macs and 1.28.2 with a Rust text frontend on iPhone.",
+    "Antalia Mini and EMA Lightning used PyTorch 2.11.0 on CPU with fixed seeds per prompt.",
+    "Piper used Sherpa-ONNX 1.13.8 with eSpeak. Output was 22.05 kHz for Piper and 24 kHz for the other configurations."
   ],
-  "prompt_counts": {
-    "general": 24,
-    "numerals": 5
-  },
-  "method": {
-    "power_channel": "macmon cpu_power (CPU package, watts)",
-    "idle_baseline": "Mean of the 10-second idle windows immediately before and after each 12-second synthesis window, with the loaded server waiting for requests.",
-    "calculation": "(mean_cpu_w - baseline_cpu_w) * elapsed_s * 60 / audio_s",
-    "workload": "Repeated ordered Turkish prompts over loopback HTTP using one serial PCM stream. The test measures warm synthesis at 24 kHz.",
-    "power_source": "AC, battery holding at 80 percent"
-  }
+  "results": [
+    {
+      "device": "MacBook Pro M4 Max",
+      "model": "Nilly Nano 1.0 INT8",
+      "sample_rate_hz": 24000,
+      "general": {
+        "median_j_per_audio_min": 1.249471,
+        "min_j_per_audio_min": 1.230426,
+        "max_j_per_audio_min": 1.274092,
+        "runs_j_per_audio_min": [
+          1.235345,
+          1.274092,
+          1.263597,
+          1.230426
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 1.230244,
+        "min_j_per_audio_min": 1.117441,
+        "max_j_per_audio_min": 1.278696,
+        "runs_j_per_audio_min": [
+          1.278696,
+          1.247676,
+          1.228482,
+          1.263431,
+          1.117441,
+          1.212648,
+          1.189318,
+          1.232005
+        ]
+      }
+    },
+    {
+      "device": "MacBook Pro M4 Max",
+      "model": "Antalia Mini 1.0.1 FP32",
+      "sample_rate_hz": 24000,
+      "general": {
+        "median_j_per_audio_min": 8.536784,
+        "min_j_per_audio_min": 8.48685,
+        "max_j_per_audio_min": 8.563078,
+        "runs_j_per_audio_min": [
+          8.552326,
+          8.48685,
+          8.563078,
+          8.521242
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 9.119339,
+        "min_j_per_audio_min": 8.842273,
+        "max_j_per_audio_min": 9.258504,
+        "runs_j_per_audio_min": [
+          9.020031,
+          8.842273,
+          9.243253,
+          9.046309,
+          9.258504,
+          9.192369,
+          8.986116,
+          9.252305
+        ]
+      }
+    },
+    {
+      "device": "MacBook Pro M4 Max",
+      "model": "Nilly Mini 2.7 INT8",
+      "sample_rate_hz": 24000,
+      "general": {
+        "median_j_per_audio_min": 8.850756,
+        "min_j_per_audio_min": 8.805919,
+        "max_j_per_audio_min": 8.904902,
+        "runs_j_per_audio_min": [
+          8.892166,
+          8.809346,
+          8.904902,
+          8.805919
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 8.989916,
+        "min_j_per_audio_min": 8.813934,
+        "max_j_per_audio_min": 9.13647,
+        "runs_j_per_audio_min": [
+          9.060602,
+          9.13647,
+          8.946893,
+          9.04273,
+          8.813934,
+          8.912671,
+          8.875893,
+          9.032939
+        ]
+      }
+    },
+    {
+      "device": "MacBook Pro M4 Max",
+      "model": "EMA Lightning 1.1.2",
+      "sample_rate_hz": 24000,
+      "general": {
+        "median_j_per_audio_min": 14.692824,
+        "min_j_per_audio_min": 14.546592,
+        "max_j_per_audio_min": 14.726368,
+        "runs_j_per_audio_min": [
+          14.696072,
+          14.689575,
+          14.726368,
+          14.546592
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 14.038404,
+        "min_j_per_audio_min": 13.879487,
+        "max_j_per_audio_min": 14.397903,
+        "runs_j_per_audio_min": [
+          13.879487,
+          13.94532,
+          14.057915,
+          13.976811,
+          14.311469,
+          14.397903,
+          14.018894,
+          14.380864
+        ]
+      }
+    },
+    {
+      "device": "MacBook Pro M4 Max",
+      "model": "Piper Fettah FP32",
+      "sample_rate_hz": 22050,
+      "general": {
+        "median_j_per_audio_min": 19.598513,
+        "min_j_per_audio_min": 18.151761,
+        "max_j_per_audio_min": 20.330492,
+        "runs_j_per_audio_min": [
+          20.073872,
+          18.151761,
+          19.123153,
+          20.330492
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 19.431505,
+        "min_j_per_audio_min": 15.308184,
+        "max_j_per_audio_min": 19.903553,
+        "runs_j_per_audio_min": [
+          19.531686,
+          19.44023,
+          19.098394,
+          15.308184,
+          19.588207,
+          19.903553,
+          19.304503,
+          19.42278
+        ]
+      }
+    },
+    {
+      "device": "MacBook Pro M4 Max",
+      "model": "Piper Fettah INT8",
+      "sample_rate_hz": 22050,
+      "general": {
+        "median_j_per_audio_min": 35.333494,
+        "min_j_per_audio_min": 34.97501,
+        "max_j_per_audio_min": 35.769345,
+        "runs_j_per_audio_min": [
+          34.97501,
+          35.769345,
+          35.383602,
+          35.283385
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 35.014367,
+        "min_j_per_audio_min": 34.090865,
+        "max_j_per_audio_min": 36.372231,
+        "runs_j_per_audio_min": [
+          35.032984,
+          34.090865,
+          34.131908,
+          36.372231,
+          35.336417,
+          34.99575,
+          34.800099,
+          35.772968
+        ]
+      }
+    },
+    {
+      "device": "MacBook Air M1",
+      "model": "Nilly Nano 1.0 INT8",
+      "sample_rate_hz": 24000,
+      "general": {
+        "median_j_per_audio_min": 1.166617,
+        "min_j_per_audio_min": 1.162583,
+        "max_j_per_audio_min": 1.171442,
+        "runs_j_per_audio_min": [
+          1.166324,
+          1.162583,
+          1.171442,
+          1.166911
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 0.959422,
+        "min_j_per_audio_min": 0.946672,
+        "max_j_per_audio_min": 0.974712,
+        "runs_j_per_audio_min": [
+          0.946672,
+          0.961458,
+          0.957855,
+          0.953842,
+          0.960989,
+          0.974712,
+          0.950837,
+          0.961379
+        ]
+      }
+    },
+    {
+      "device": "MacBook Air M1",
+      "model": "Nilly Mini 2.7 INT8",
+      "sample_rate_hz": 24000,
+      "general": {
+        "median_j_per_audio_min": 8.565183,
+        "min_j_per_audio_min": 8.544041,
+        "max_j_per_audio_min": 8.593812,
+        "runs_j_per_audio_min": [
+          8.544041,
+          8.562123,
+          8.568242,
+          8.593812
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 8.445583,
+        "min_j_per_audio_min": 8.379828,
+        "max_j_per_audio_min": 8.474426,
+        "runs_j_per_audio_min": [
+          8.379828,
+          8.427191,
+          8.451152,
+          8.431798,
+          8.440014,
+          8.474426,
+          8.474047,
+          8.45508
+        ]
+      }
+    },
+    {
+      "device": "MacBook Air M1",
+      "model": "Antalia Mini 1.0.1 FP32",
+      "sample_rate_hz": 24000,
+      "general": {
+        "median_j_per_audio_min": 9.061413,
+        "min_j_per_audio_min": 9.027262,
+        "max_j_per_audio_min": 9.083872,
+        "runs_j_per_audio_min": [
+          9.058071,
+          9.083872,
+          9.064755,
+          9.027262
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 9.480665,
+        "min_j_per_audio_min": 9.363282,
+        "max_j_per_audio_min": 9.581008,
+        "runs_j_per_audio_min": [
+          9.499933,
+          9.581008,
+          9.504414,
+          9.424568,
+          9.461396,
+          9.452976,
+          9.363282,
+          9.516161
+        ]
+      }
+    },
+    {
+      "device": "MacBook Air M1",
+      "model": "EMA Lightning 1.1.2",
+      "sample_rate_hz": 24000,
+      "general": {
+        "median_j_per_audio_min": 17.356846,
+        "min_j_per_audio_min": 17.281342,
+        "max_j_per_audio_min": 17.390145,
+        "runs_j_per_audio_min": [
+          17.281342,
+          17.344646,
+          17.369046,
+          17.390145
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 16.245962,
+        "min_j_per_audio_min": 16.091771,
+        "max_j_per_audio_min": 16.376413,
+        "runs_j_per_audio_min": [
+          16.292948,
+          16.373448,
+          16.208481,
+          16.091771,
+          16.255162,
+          16.236762,
+          16.190318,
+          16.376413
+        ]
+      }
+    },
+    {
+      "device": "MacBook Air M1",
+      "model": "Piper Fettah FP32",
+      "sample_rate_hz": 22050,
+      "general": {
+        "median_j_per_audio_min": 26.242333,
+        "min_j_per_audio_min": 26.213922,
+        "max_j_per_audio_min": 26.34719,
+        "runs_j_per_audio_min": [
+          26.226447,
+          26.34719,
+          26.258218,
+          26.213922
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 25.50998,
+        "min_j_per_audio_min": 25.340584,
+        "max_j_per_audio_min": 25.588583,
+        "runs_j_per_audio_min": [
+          25.585368,
+          25.588583,
+          25.340584,
+          25.518508,
+          25.405732,
+          25.527262,
+          25.405304,
+          25.501453
+        ]
+      }
+    },
+    {
+      "device": "MacBook Air M1",
+      "model": "Piper Fettah INT8",
+      "sample_rate_hz": 22050,
+      "general": {
+        "median_j_per_audio_min": 44.612222,
+        "min_j_per_audio_min": 44.532031,
+        "max_j_per_audio_min": 44.960354,
+        "runs_j_per_audio_min": [
+          44.532031,
+          44.583764,
+          44.960354,
+          44.64068
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 43.738723,
+        "min_j_per_audio_min": 43.416261,
+        "max_j_per_audio_min": 44.432836,
+        "runs_j_per_audio_min": [
+          43.880741,
+          43.675058,
+          43.832942,
+          43.468422,
+          43.416261,
+          43.802387,
+          43.538488,
+          44.432836
+        ]
+      }
+    },
+    {
+      "device": "iPhone 17 Pro",
+      "model": "Nilly Nano 1.0 INT8",
+      "sample_rate_hz": 24000,
+      "general": {
+        "median_j_per_audio_min": 1.566047,
+        "min_j_per_audio_min": 1.562487,
+        "max_j_per_audio_min": 1.568647,
+        "runs_j_per_audio_min": [
+          1.562487,
+          1.564001,
+          1.568647,
+          1.568093
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 1.202059,
+        "min_j_per_audio_min": 1.118266,
+        "max_j_per_audio_min": 1.227024,
+        "runs_j_per_audio_min": [
+          1.227024,
+          1.118266,
+          1.144178,
+          1.196941,
+          1.216776,
+          1.202872,
+          1.201247,
+          1.208414
+        ]
+      }
+    },
+    {
+      "device": "iPhone 17 Pro",
+      "model": "Nilly Mini 2.7 INT8",
+      "sample_rate_hz": 24000,
+      "general": {
+        "median_j_per_audio_min": 8.385112,
+        "min_j_per_audio_min": 8.189907,
+        "max_j_per_audio_min": 8.821708,
+        "runs_j_per_audio_min": [
+          8.821708,
+          8.465965,
+          8.304259,
+          8.189907
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 8.456789,
+        "min_j_per_audio_min": 8.206735,
+        "max_j_per_audio_min": 8.791953,
+        "runs_j_per_audio_min": [
+          8.788267,
+          8.791953,
+          8.632575,
+          8.401785,
+          8.406821,
+          8.406588,
+          8.506756,
+          8.206735
+        ]
+      }
+    },
+    {
+      "device": "iPhone 17 Pro",
+      "model": "Piper Fettah FP32",
+      "sample_rate_hz": 22050,
+      "general": {
+        "median_j_per_audio_min": 19.889274,
+        "min_j_per_audio_min": 19.619487,
+        "max_j_per_audio_min": 20.853544,
+        "runs_j_per_audio_min": [
+          20.853544,
+          20.066427,
+          19.71212,
+          19.619487
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 19.4985,
+        "min_j_per_audio_min": 19.154448,
+        "max_j_per_audio_min": 20.580202,
+        "runs_j_per_audio_min": [
+          20.301761,
+          20.580202,
+          20.286224,
+          19.476429,
+          19.487831,
+          19.500661,
+          19.496339,
+          19.154448
+        ]
+      }
+    },
+    {
+      "device": "iPhone 17 Pro",
+      "model": "Piper Fettah INT8",
+      "sample_rate_hz": 22050,
+      "general": {
+        "median_j_per_audio_min": 30.669146,
+        "min_j_per_audio_min": 29.971992,
+        "max_j_per_audio_min": 31.188632,
+        "runs_j_per_audio_min": [
+          31.188632,
+          31.07006,
+          30.268232,
+          29.971992
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 29.729794,
+        "min_j_per_audio_min": 29.239627,
+        "max_j_per_audio_min": 30.207454,
+        "runs_j_per_audio_min": [
+          29.718237,
+          30.127505,
+          30.024404,
+          30.207454,
+          29.239627,
+          29.73117,
+          29.657099,
+          29.728417
+        ]
+      }
+    },
+    {
+      "device": "Apple Watch Ultra 2",
+      "model": "Nilly Nano 1.0 INT8",
+      "sample_rate_hz": 24000,
+      "general": {
+        "median_j_per_audio_min": 0.173419,
+        "min_j_per_audio_min": 0.173179,
+        "max_j_per_audio_min": 0.173815,
+        "runs_j_per_audio_min": [
+          0.173815,
+          0.173407,
+          0.173179,
+          0.173432
+        ]
+      },
+      "numerals": {
+        "median_j_per_audio_min": 0.174649,
+        "min_j_per_audio_min": 0.174162,
+        "max_j_per_audio_min": 0.175172,
+        "runs_j_per_audio_min": [
+          0.175156,
+          0.175113,
+          0.175172,
+          0.174305,
+          0.174162,
+          0.174638,
+          0.174659,
+          0.174471
+        ]
+      }
+    }
+  ]
 }

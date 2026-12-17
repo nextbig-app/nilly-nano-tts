@@ -171,9 +171,11 @@ Hız, bir saniyede üretilen sesin saniye cinsinden süresidir. İlk ses, ilk 96
 
 ### Bir dakikalık ses üretiminin CPU enerjisi
 
-![M4 Max üzerinde üretilen sesin dakikası başına tahmini ek CPU enerjisi. Genel metin 1,40 J, sayı ağırlıklı metin 1,57 J.](charts/energy-efficiency.png)
+![Genel metinlerde bir dakikalık ses üretimi için Nilly Nano’nun CPU enerjisi M4 Max’te 1,25 J, M1’de 1,17 J, iPhone 17 Pro’da 1,57 J ve Apple Watch Ultra 2’de 0,173 J oldu.](charts/energy-efficiency.png)
 
-M4 Max MacBook Pro’da Nilly Nano v1.0.0 çalışırken CPU paketinin enerji tüketimini macOS güç telemetrisinden hesapladık. Her metin grubu için model bellekteyken dört ölçüm yaptık ve boşta tüketimi çıkardık. Yerel HTTP üzerinden sıralı istek gönderdik ve üretilen PCM sesinin süresini oynatma yapmadan hesapladık. Grafikteki ince çizgiler en düşük ve en yüksek değerleri gösteriyor. [Ölçüm verileri](charts/energy-efficiency.json)
+Aynı cihazdaki modelleri karşılaştırın. Her model ve cihaz için ısınma sonrasında 136 isteği sırayla işledik. Ses oynatmadan, uygulamanın CPU enerjisinden boşta tüketimi çıkardık. Çubuklar medyanı, ince çizgiler ise 24 genel metinle yapılan dört turun ve sayı ağırlıklı beş metinle yapılan sekiz turun en düşük ve en yüksek değerlerini gösteriyor.
+
+Apple Watch’ta yalnızca Nano’yu test ettik. Ölçüm, cihazın toplam pil tüketimini ve ses kalitesini kapsamıyor. [Yöntem ve ölçüm verileri](charts/energy-efficiency.json)
 
 ### İlk açılışta ses üretimi
 

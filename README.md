@@ -179,9 +179,11 @@ The M4 Max and M1 ran macOS 27.2.1 and 27.3 respectively. The Pi 4 Model B ran D
 
 ### CPU energy per minute of speech
 
-![Estimated incremental CPU energy on M4 Max. General text 1.40 J and number-heavy text 1.57 J per minute of generated audio.](charts/energy-efficiency.png)
+![Nilly Nano CPU energy per minute of speech on general text was 1.25 J on M4 Max, 1.17 J on M1, 1.57 J on iPhone 17 Pro and 0.173 J on Apple Watch Ultra 2.](charts/energy-efficiency.png)
 
-On an M4 Max MacBook Pro running Nilly Nano v1.0.0, we estimated CPU package energy from macOS power telemetry. We subtracted the idle baseline from four warm synthesis runs per workload. We sent sequential requests over local HTTP and measured the duration of the generated PCM without playing it. The whiskers show the lowest and highest results. [Measurement data](charts/energy-efficiency.json)
+Compare models on the same device. For each model and device, we ran 136 sequential requests after warm-up and subtracted idle CPU energy from the energy attributed to the app. We generated audio without playing it. Bars show the median and whiskers span the full range across four runs of 24 general prompts and eight runs of five number-heavy prompts.
+
+We tested only Nano on Apple Watch. These measurements exclude total device battery use and do not assess voice quality. [Method and measurement data](charts/energy-efficiency.json)
 
 ### How quickly does the watch speak?
 
