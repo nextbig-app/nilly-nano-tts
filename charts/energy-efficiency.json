@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-17",
+  "release": "v1.0.0",
+  "device": "MacBook Pro (M4 Max, Mac16,6)",
+  "os": "macOS 27.2.1",
+  "monitor": "macmon 0.12.1",
+  "metric": "Incremental CPU energy in joules per minute of generated audio",
+  "sampling_interval_ms": 500,
+  "runtime_sha256": "87f7346b42f2c6fd31ab3f477a71e17b1c4de0960185ba44c2061f3b8d6faed3",
+  "model_sha256": "2b2a2c5a36e2418e50c5588d1426d588e434d7b015972315f2a11459c4c9b818",
+  "summary": {
+    "general": {
+      "median_j_per_audio_min": 1.402917,
+      "min_j_per_audio_min": 0.932346,
+      "max_j_per_audio_min": 1.681136
+    },
+    "numerals": {
+      "median_j_per_audio_min": 1.566369,
+      "min_j_per_audio_min": 1.253637,
+      "max_j_per_audio_min": 1.73964
+    }
+  },
+  "phases": [
+    {
+      "phase": "idle",
+      "elapsed_s": 10.003356,
+      "audio_s": 0.0,
+      "requests": 0,
+      "samples": 19,
+      "sampled_s": 9.498642,
+      "mean_cpu_w": 8.173037
+    },
+    {
+      "phase": "general",
+      "elapsed_s": 12.002131,
+      "audio_s": 3049.744,
+      "requests": 1143,
+      "samples": 23,
+      "sampled_s": 11.490502,
+      "mean_cpu_w": 13.306184,
+      "baseline_cpu_w": 7.789629,
+      "added_cpu_j_per_audio_min": 1.302609
+    },
+    {
+      "phase": "idle",
+      "elapsed_s": 10.003513,
+      "audio_s": 0.0,
+      "requests": 0,
+      "samples": 19,
+      "sampled_s": 9.492449,
+      "mean_cpu_w": 7.40622
+    },
+    {
+      "phase": "numerals",
+      "elapsed_s": 12.005182,
+      "audio_s": 3016.234667,
+      "requests": 1332,
+      "samples": 23,
+      "sampled_s": 11.498116,
+      "mean_cpu_w": 12.252404,
+      "baseline_cpu_w": 7.002916,
+      "added_cpu_j_per_audio_min": 1.253637
+    },
+    {
+      "phase": "idle",
+      "elapsed_s": 10.002179,
+      "audio_s": 0.0,
+      "requests": 0,
+      "samples": 19,
+      "sampled_s": 9.517119,
+      "mean_cpu_w": 6.599611
+    },
+    {
+      "phase": "numerals",
+      "elapsed_s": 12.00311,
+      "audio_s": 3003.52,
+      "requests": 1326,
+      "samples": 23,
+      "sampled_s": 11.497775,
+      "mean_cpu_w": 13.841785,
+      "baseline_cpu_w": 6.696017,
+      "added_cpu_j_per_audio_min": 1.713418
+    },
+    {
+      "phase": "idle",
+      "elapsed_s": 10.003863,
+      "audio_s": 0.0,
+      "requests": 0,
+      "samples": 19,
+      "sampled_s": 9.496137,
+      "mean_cpu_w": 6.792423
+    },
+    {
+      "phase": "general",
+      "elapsed_s": 12.008161,
+      "audio_s": 3034.330667,
+      "requests": 1136,
+      "samples": 23,
+      "sampled_s": 11.503662,
+      "mean_cpu_w": 14.492269,
+      "baseline_cpu_w": 8.161461,
+      "added_cpu_j_per_audio_min": 1.503225
+    },
+    {
+      "phase": "idle",
+      "elapsed_s": 10.004643,
+      "audio_s": 0.0,
+      "requests": 0,
+      "samples": 19,
+      "sampled_s": 9.481623,
+      "mean_cpu_w": 9.530499
+    },
+    {
+      "phase": "general",
+      "elapsed_s": 12.010239,
+      "audio_s": 3071.734667,
+      "requests": 1151,
+      "samples": 23,
+      "sampled_s": 11.496811,
+      "mean_cpu_w": 13.674096,
+      "baseline_cpu_w": 9.69982,
+      "added_cpu_j_per_audio_min": 0.932346
+    },
+    {
+      "phase": "idle",
+      "elapsed_s": 10.003937,
+      "audio_s": 0.0,
+      "requests": 0,
+      "samples": 19,
+      "sampled_s": 9.514092,
+      "mean_cpu_w": 9.86914
+    },
+    {
+      "phase": "numerals",
+      "elapsed_s": 12.002333,
+      "audio_s": 3013.248,
+      "requests": 1330,
+      "samples": 23,
+      "sampled_s": 11.502865,
+      "mean_cpu_w": 15.360874,
+      "baseline_cpu_w": 8.081781,
+      "added_cpu_j_per_audio_min": 1.73964
+    },
+    {
+      "phase": "idle",
+      "elapsed_s": 10.003214,
+      "audio_s": 0.0,
+      "requests": 0,
+      "samples": 19,
+      "sampled_s": 9.47998,
+      "mean_cpu_w": 6.294421
+    },
+    {
+      "phase": "numerals",
+      "elapsed_s": 12.002675,
+      "audio_s": 3050.218667,
+      "requests": 1347,
+      "samples": 23,
+      "sampled_s": 11.50221,
+      "mean_cpu_w": 13.018733,
+      "baseline_cpu_w": 7.007243,
+      "added_cpu_j_per_audio_min": 1.41932
+    },
+    {
+      "phase": "idle",
+      "elapsed_s": 10.003391,
+      "audio_s": 0.0,
+      "requests": 0,
+      "samples": 19,
+      "sampled_s": 9.495635,
+      "mean_cpu_w": 7.720065
+    },
+    {
+      "phase": "general",
+      "elapsed_s": 12.001041,
+      "audio_s": 3066.668,
+      "requests": 1149,
+      "samples": 23,
+      "sampled_s": 11.488822,
+      "mean_cpu_w": 15.080762,
+      "baseline_cpu_w": 7.920986,
+      "added_cpu_j_per_audio_min": 1.681136
+    },
+    {
+      "phase": "idle",
+      "elapsed_s": 10.003413,
+      "audio_s": 0.0,
+      "requests": 0,
+      "samples": 19,
+      "sampled_s": 9.512511,
+      "mean_cpu_w": 8.121907
+    }
+  ],
+  "prompt_counts": {
+    "general": 24,
+    "numerals": 5
+  },
+  "method": {
+    "power_channel": "macmon cpu_power (CPU package, watts)",
+    "idle_baseline": "Mean of the 10-second idle windows immediately before and after each 12-second synthesis window, with the loaded server waiting for requests.",
+    "calculation": "(mean_cpu_w - baseline_cpu_w) * elapsed_s * 60 / audio_s",
+    "workload": "Repeated ordered Turkish prompts over loopback HTTP using one serial PCM stream. The test measures warm synthesis at 24 kHz.",
+    "power_source": "AC, battery holding at 80 percent"
+  }
+}

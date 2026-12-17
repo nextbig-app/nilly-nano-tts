@@ -169,6 +169,12 @@ Beş fiziksel cihazın her birinde 29 farklı metin, toplam 194 istekte 497,8 sa
 
 Hız, bir saniyede üretilen sesin saniye cinsinden süresidir. İlk ses, ilk 960 PCM örneğinin hazır olduğu anı ölçer. Model yükleme, bağlantı kurma ve oynatma süreleri hariçtir. Aralık 2026’da her cihazda tek bir seri test yapıldı. Her grupta beş ısınma isteğinin ardından 24 genel cümle altışar kez, sayı ağırlıklı beş metin onar kez işlendi.
 
+### Bir dakikalık ses üretiminin CPU enerjisi
+
+![M4 Max üzerinde üretilen sesin dakikası başına tahmini ek CPU enerjisi. Genel metin 1,40 J, sayı ağırlıklı metin 1,57 J.](charts/energy-efficiency.png)
+
+M4 Max MacBook Pro’da Nilly Nano v1.0.0 çalışırken CPU paketinin enerji tüketimini macOS güç telemetrisinden hesapladık. Her metin grubu için model bellekteyken dört ölçüm yaptık ve boşta tüketimi çıkardık. Yerel HTTP üzerinden sıralı istek gönderdik ve üretilen PCM sesinin süresini oynatma yapmadan hesapladık. Grafikteki ince çizgiler en düşük ve en yüksek değerleri gösteriyor. [Ölçüm verileri](charts/energy-efficiency.json)
+
 ### İlk açılışta ses üretimi
 
 Yerel test uygulamamızla yapılan tek tanıtım denemesinde model yükleme dahil ilk ses iPhone’da **26,75 ms**, saatte **53,40 ms** sürdü. Apple Watch modeli 24,45 ms’de yükledi ve 28,94 ms sonra ilk ses verisini üretti.

@@ -177,6 +177,12 @@ The same 29 prompts produced **8 minutes and 17.8 seconds** of speech per device
 
 The M4 Max and M1 ran macOS 27.2.1 and 27.3 respectively. The Pi 4 Model B ran Debian 13 ARM64 and peaked at 11.57 MiB server RSS on general text. The iPhone ran iOS 27.3. The watch ran watchOS 27.3.
 
+### CPU energy per minute of speech
+
+![Estimated incremental CPU energy on M4 Max. General text 1.40 J and number-heavy text 1.57 J per minute of generated audio.](charts/energy-efficiency.png)
+
+On an M4 Max MacBook Pro running Nilly Nano v1.0.0, we estimated CPU package energy from macOS power telemetry. We subtracted the idle baseline from four warm synthesis runs per workload. We sent sequential requests over local HTTP and measured the duration of the generated PCM without playing it. The whiskers show the lowest and highest results. [Measurement data](charts/energy-efficiency.json)
+
 ### How quickly does the watch speak?
 
 On Apple Watch Ultra 2, the model loaded in **24.45 ms**. The first audio followed **28.94 ms** later. The watch generated all 6.188 seconds of the introduction itself. The iPhone collected the result after playback.
